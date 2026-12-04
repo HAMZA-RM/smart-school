@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rejoindre une classe — Smart School</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="brand-panel">
+      <div class="brand-mark">S</div>
+      <p class="eyebrow">SMART SCHOOL</p>
+      <h1>Ta classe,<br>en un scan.</h1>
+      <p class="brand-copy">Le QR te permet de rejoindre la classe de ton enseignant.</p>
+      <a class="auth-home-link" href="/">← Retour à l’accueil</a>
+    </section>
+    <section class="form-panel">
+      <div class="form-heading"><p class="eyebrow">INVITATION DE CLASSE</p><h2 id="join-title">Rejoindre la classe</h2><p id="join-copy">Vérification du QR d’invitation…</p></div>
+      <p id="join-message" class="message" role="status"></p>
+      <a id="dashboard-link" class="submit join-action hidden" href="/pages/dashboard.html">Voir mes classes <span>→</span></a>
+    </section>
+  </main>
+  <script src="../js/api-config.js" defer></script>
+  <script src="../js/appearance.js" defer></script>
+  <script src="../js/join-qr.js" defer></script>
+</body>
+</html>

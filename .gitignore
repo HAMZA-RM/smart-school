@@ -1,0 +1,25 @@
+backend/.venv/
+backend/.python/
+backend/.uv-cache/
+backend/school.db
+*.db
+*.sqlite
+*.sqlite3
+**/__pycache__/
+*.py[cod]
+
+# Local environment and generated secrets
+**/.env
+**/.env.*
+!.env.example
+backend/.secret_key
+
+# Uploaded class materials, submissions and absence documents stay local.
+uploads/*
+!uploads/*/
+uploads/*/*
+!uploads/*/.gitkeep
+
+# Local archives and scratch files
+*.zip
+/work/

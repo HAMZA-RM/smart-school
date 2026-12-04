@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174b91">
+  <title>Administration — Smart School</title>
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body class="service-body">
+  <header class="service-nav">
+    <a class="landing-brand" href="/pages/dashboard.html"><span class="brand-mark">S</span><span>Smart<span class="brand-school">School</span></span></a>
+    <div class="service-nav-actions"><label class="language-control" for="language-select"><span>Langue</span><select id="language-select" aria-label="Langue"><option value="fr">Français</option><option value="en">English</option><option value="ar">العربية</option></select></label><a class="nav-login" href="/pages/dashboard.html">Retour à mon espace <span>↗</span></a></div>
+  </header>
+  <main class="service-main">
+    <section class="service-heading"><p class="landing-kicker"><span></span> CONTACT & SERVICES</p><h1 id="service-title">Contacter l’administration</h1><p id="service-intro">Réserve une salle ou le terrain, demande un document ou pose une question à l’administration.</p></section>
+    <section id="student-service" class="service-card" hidden>
+      <p class="message" id="service-message" role="status"></p>
+      <section id="service-start" class="service-start"><h2>De quoi as-tu besoin ?</h2><p>Choisis le sujet de ta demande :</p><div class="service-choice-grid"><button type="button" class="service-choice" data-service-choice="reservation"><span>▦</span><b>Réserver un espace</b><small>Salle ou terrain</small></button><button type="button" class="service-choice" data-service-choice="insurance"><span>✓</span><b>Assurance scolaire</b><small>Demander les consignes de paiement</small></button><button type="button" class="service-choice" data-service-choice="document"><span>▤</span><b>Demander un document</b><small>Attestation, relevé…</small></button><button type="button" class="service-choice" data-service-choice="message"><span>✉</span><b>Autre demande</b><small>Écrire à l’administration</small></button></div></section>
+      <form id="service-request-form" class="service-form" hidden>
+        <input type="hidden" name="type" id="request-type">
+        <button type="button" id="service-back" class="service-back">← Changer de demande</button>
+        <div class="service-fields" data-fields="reservation"><label>Lieu<select name="resource"><option value="room">Salle</option><option value="field">Terrain</option></select></label><label>Jour souhaité<input name="date" type="date"></label><label>Horaire souhaité<input name="time" maxlength="80" placeholder="Ex. 14:00–16:00"></label><label>Motif (facultatif)<textarea name="message" rows="2" maxlength="3000" placeholder="Précise brièvement ta demande"></textarea></label></div>
+        <div class="service-fields" data-fields="insurance" hidden><div class="offline-payment-note"><b>Assurance scolaire · paiement hors ligne</b><p>Ta demande va être envoyée à l’administration. Elle te répondra ici avec le montant et les consignes de paiement. Aucun renseignement bancaire n’est demandé.</p></div></div>
+        <div class="service-fields" data-fields="document" hidden><label>Document souhaité<select name="document"><option value="enrollment">Attestation de scolarité</option><option value="attendance">Attestation de présence</option><option value="grades">Relevé de notes</option><option value="other">Autre document</option></select></label><label>Précisions (facultatif)<textarea name="document_message" rows="2" maxlength="3000" placeholder="Ajoute une précision si nécessaire"></textarea></label></div>
+        <div class="service-fields" data-fields="message" hidden><label>Ton message<textarea name="general_message" rows="3" maxlength="3000" placeholder="Écris ton message à l’administration"></textarea></label></div>
+        <button class="submit" type="submit">Envoyer la demande</button>
+      </form>
+      <details class="service-history"><summary>Suivre mes demandes</summary><div id="my-service-requests" class="service-request-list"><p class="muted">Chargement…</p></div></details>
+    </section>
+    <section id="teacher-service" class="service-card" hidden>
+      <div class="service-admin-note"><b>Boîte de demandes</b><p>Les demandes des étudiants restent dans Smart School. Réponds ici, notamment avec les consignes de paiement hors ligne pour l’assurance.</p></div>
+      <div id="admin-service-requests" class="service-request-list"><p class="muted">Chargement…</p></div>
+      <section class="reset-admin-section"><h2>Récupération des comptes</h2><p>Vérifie l’identité de l’élève avant de créer un mot de passe temporaire. Remets-le-lui directement, puis demande-lui de le changer dans ses paramètres.</p><div id="password-reset-requests" class="service-request-list"><p class="muted">Chargement…</p></div></section>
+    </section>
+    <p id="service-error" class="message" role="status"></p>
+  </main>
+  <footer class="pro-footer"><a href="/pages/dashboard.html">← Retour à Smart School</a><span>Smart School · Projet de démonstration</span></footer>
+  <script src="/js/api-config.js" defer></script><script src="/js/appearance.js" defer></script><script src="/js/language.js" defer></script><script src="/js/services.js" defer></script>
+</body>
+</html>

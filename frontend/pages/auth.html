@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connexion — Smart School</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <main class="auth-shell">
+    <section class="brand-panel">
+      <div class="brand-mark">S</div>
+      <p class="eyebrow">SMART SCHOOL</p>
+      <h1>Apprendre,<br>ensemble.</h1>
+      <p class="brand-copy">Retrouve tes classes, tes cours et ton travail au même endroit.</p>
+      <section class="pro-offer" aria-labelledby="pro-title">
+        <div class="pro-offer-heading"><span class="pro-badge">OFFRE ANNUELLE</span><span class="pro-duration">20 $ / an</span></div>
+        <h2 id="pro-title">Smart Class Pro</h2>
+        <p class="pro-intro">Une année scolaire mieux organisée pour ton établissement.</p>
+        <ul>
+          <li>Classes et étudiants sans limite pratique</li>
+          <li>Statistiques sur les notes, présences et devoirs</li>
+          <li>Exports des résultats et présences en PDF ou Excel</li>
+          <li>Notifications pour les échéances et absences</li>
+          <li>Plus d’espace pour les cours et travaux</li>
+          <li>Logo personnalisé, sauvegardes et aide prioritaire</li>
+          <li>Cours, QR code et visioconférence Jitsi</li>
+        </ul>
+        <p class="pro-note">Offre en préparation — fonctions et conditions à confirmer.</p>
+      </section>
+      <a class="auth-home-link" href="/">← Retour à l’accueil</a>
+    </section>
+    <section class="form-panel">
+      <div class="form-heading"><p class="eyebrow">ESPACE SCOLAIRE</p><h2 id="form-title">Bon retour !</h2><p id="form-subtitle">Connecte-toi pour continuer.</p></div>
+      <p class="file-preview-note">Tu as ouvert l’aperçu HTML. Pour créer ton compte, double-clique sur <b>Démarrer Smart School.bat</b> dans le dossier du projet. Le navigateur ouvrira ensuite la page d’inscription fonctionnelle.</p>
+      <div class="tabs"><button class="tab active" data-mode="login">Connexion</button><button class="tab" data-mode="register">Inscription</button></div>
+      <form id="auth-form">
+        <label id="name-wrap" class="hidden">Nom complet<input name="name" autocomplete="name" maxlength="100"></label>
+        <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
+        <label>Mot de passe<input name="password" type="password" minlength="8" autocomplete="current-password" required></label>
+        <a id="forgot-password-link" class="forgot-password-link" href="/pages/forgot-password.html">Mot de passe oublié ?</a>
+        <label id="role-wrap" class="hidden">Je suis<select name="role"><option value="student">Étudiant</option><option value="teacher">Enseignant</option></select></label>
+        <label id="teacher-code-wrap" class="hidden">Code d’invitation enseignant<input name="teacher_code" autocomplete="off" maxlength="120"></label>
+        <p id="message" class="message" role="status"></p>
+        <button class="submit" type="submit" id="submit-button">Se connecter <span>→</span></button>
+      </form>
+    </section>
+  </main>
+  <script src="../js/api-config.js" defer></script>
+  <script src="../js/appearance.js" defer></script>
+  <script src="../js/auth.js" defer></script>
+  <script src="../js/chatbot.js" defer></script>
+</body>
+</html>

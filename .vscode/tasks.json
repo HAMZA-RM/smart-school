@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Démarrer Smart School",
+      "type": "process",
+      "command": "${workspaceFolder}\\backend\\.venv\\Scripts\\flask.exe",
+      "args": [
+        "--app", "app",
+        "run",
+        "--host", "0.0.0.0",
+        "--port", "5000"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}\\backend"
+      },
+      "presentation": {
+        "reveal": "always",
+        "focus": true,
+        "panel": "dedicated"
+      },
+      "problemMatcher": [],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
